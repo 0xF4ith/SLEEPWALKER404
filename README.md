@@ -23,7 +23,7 @@ SLEEPWALKER 404 is a Claude agent desk for Solana memecoins. You give Claude one
 | Scam listings blocked | 39 |
 | Duplicate orders killed | 22 |
 | Notes written to the vault | 53 |
-| Best trade | $SNEEDY +59% → +$1,741 |
+| Best trade | $SNEEDY +42% → +$1,741 |
 | Worst trade | -$116 (stop hit, the bot kept going) |
 
 | Coin | Trades | Wins | P/L |
